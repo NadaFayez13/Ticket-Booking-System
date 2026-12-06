@@ -1,0 +1,5 @@
+# You must review all changes
+* @NadaFayez13
+
+# Protect the CODEOWNERS file itself
+/.github/CODEOWNERS @NadaFayez13
