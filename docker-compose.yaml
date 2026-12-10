@@ -1,0 +1,49 @@
+services:
+  node1:
+    image: cockroachdb/cockroach:latest
+    container_name: node1
+    hostname: node1
+    ports:
+      - "26257:26257"
+      - "8080:8080"
+    volumes:
+      - "node1:/cockroach/cockroach-data"
+    command: start --insecure --join=node1,node2,node3
+    networks:
+      - cinema_net
+
+  node2:
+    image: cockroachdb/cockroach:latest
+    container_name: node2
+    hostname: node2
+    ports:
+      - "26258:26257"
+      - "8081:8080"
+    volumes:
+      - "node2:/cockroach/cockroach-data"
+    command: start --insecure --join=node1,node2,node3
+    networks:
+      - cinema_net
+
+  node3:
+    image: cockroachdb/cockroach:latest
+    container_name: node3
+    hostname: node3
+    ports:
+      - "26259:26257"
+      - "8082:8080"
+    volumes:
+      - "node3:/cockroach/cockroach-data"
+    command: start --insecure --join=node1,node2,node3
+    networks:
+      - cinema_net
+
+networks:
+  cinema_net:
+    name: cinema_net
+    driver: bridge
+
+volumes:
+  node1:
+  node2:
+  node3:

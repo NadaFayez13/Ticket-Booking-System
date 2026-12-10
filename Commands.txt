@@ -1,0 +1,44 @@
+# 1. Create Docker network
+docker network create -d bridge cinema_net
+
+# 2. Start CockroachDB nodes
+docker run -d \
+  --name=node1 \
+  --hostname=node1 \
+  --net=cinema_net \
+  -p 26257:26257 -p 8080:8080 \
+  -v "node1:/cockroach/cockroach-data" \
+  cockroachdb/cockroach:latest start \
+  --insecure \
+  --join=node1,node2,node3
+
+docker run -d \
+  --name=node2 \
+  --hostname=node2 \
+  --net=cinema_net \
+  -p 26258:26257 -p 8081:8080 \
+  -v "node2:/cockroach/cockroach-data" \
+  cockroachdb/cockroach:latest start \
+  --insecure \
+  --join=node1,node2,node3
+
+docker run -d \
+  --name=node3 \
+  --hostname=node3 \
+  --net=cinema_net \
+  -p 26259:26257 -p 8082:8080 \
+  -v "node3:/cockroach/cockroach-data" \
+  cockroachdb/cockroach:latest start \
+  --insecure \
+  --join=node1,node2,node3
+
+# 3. Initialize cluster
+docker exec -it node1 ./cockroach init --insecure --host=node1
+
+# 4. Apply schema (adjusting ON DELETE SET NULL on NOT NULL column) and seed data
+sed 's/ON DELETE SET NULL/ON DELETE NO ACTION/g' /mnt/c/Users/NadaF/Downloads/schema.sql | docker exec -i node1 ./cockroach sql --insecure --host=node1
+docker exec -i node1 ./cockroach sql --insecure --host=node1 < /mnt/c/Users/NadaF/Downloads/seed.sql
+
+# 5. Verify tables and sample data across nodes
+docker exec -it node2 ./cockroach sql --insecure --host=node2 -d cinema_booking -e "SHOW TABLES;"
+docker exec -it node3 ./cockroach sql --insecure --host=node3 -d cinema_booking -e "SELECT count(*) AS customers_count FROM customers;"
