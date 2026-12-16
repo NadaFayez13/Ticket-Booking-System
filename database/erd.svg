@@ -1,0 +1,630 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1422pt" height="855pt" viewBox="0.00 0.00 1422.00 855.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 851)">
+<title>CinemaERD</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-851 1418.25,-851 1418.25,4 -4,4"/>
+<!-- CUSTOMERS -->
+<g id="node1" class="node">
+<title>CUSTOMERS</title>
+<polygon fill="#e8f0fe" stroke="black" points="239.64,-681.4 159.75,-681.4 159.75,-645.4 239.64,-645.4 239.64,-681.4"/>
+<text xml:space="preserve" text-anchor="start" x="167.75" y="-661.4" font-family="Arial" font-weight="bold" font-size="10.00">CUSTOMERS</text>
+</g>
+<!-- R_CUST_BOOK -->
+<g id="node9" class="node">
+<title>R_CUST_BOOK</title>
+<polygon fill="#fef7e0" stroke="black" points="298.7,-598.6 255.32,-580.6 298.7,-562.6 342.07,-580.6 298.7,-598.6"/>
+<text xml:space="preserve" text-anchor="middle" x="298.7" y="-577.6" font-family="Arial" font-size="10.00">MAKES</text>
+</g>
+<!-- CUSTOMERS&#45;&gt;R_CUST_BOOK -->
+<g id="edge1" class="edge">
+<title>CUSTOMERS-&gt;R_CUST_BOOK</title>
+<path fill="none" stroke="black" d="M220.69,-645.26C239.99,-629.51 268.05,-606.61 284.73,-592.99"/>
+<text xml:space="preserve" text-anchor="middle" x="257.63" y="-619.3" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- c_id -->
+<g id="node19" class="node">
+<title>c_id</title>
+<ellipse fill="none" stroke="black" cx="402.7" cy="-580.6" rx="42.37" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="375.46" y="-578.6" font-family="Arial" text-decoration="underline" font-size="10.00">customer_id</text>
+</g>
+<!-- CUSTOMERS&#45;&gt;c_id -->
+<g id="edge21" class="edge">
+<title>CUSTOMERS-&gt;c_id</title>
+<path fill="none" stroke="black" d="M239.8,-646.44C278.86,-630.89 337.34,-607.61 372.57,-593.59"/>
+</g>
+<!-- c_name -->
+<g id="node20" class="node">
+<title>c_name</title>
+<ellipse fill="none" stroke="black" cx="35.7" cy="-580.6" rx="35.7" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="35.7" y="-577.6" font-family="Arial" font-size="10.00">full_name</text>
+</g>
+<!-- CUSTOMERS&#45;&gt;c_name -->
+<g id="edge22" class="edge">
+<title>CUSTOMERS-&gt;c_name</title>
+<path fill="none" stroke="black" d="M164.51,-645.07C133.27,-629.67 88.38,-607.56 60.68,-593.91"/>
+</g>
+<!-- c_email -->
+<g id="node21" class="node">
+<title>c_email</title>
+<ellipse fill="none" stroke="black" cx="116.7" cy="-580.6" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="116.7" y="-577.6" font-family="Arial" font-size="10.00">email</text>
+</g>
+<!-- CUSTOMERS&#45;&gt;c_email -->
+<g id="edge23" class="edge">
+<title>CUSTOMERS-&gt;c_email</title>
+<path fill="none" stroke="black" d="M182.09,-645.26C167.06,-630.63 145.67,-609.81 131.5,-596.01"/>
+</g>
+<!-- c_date -->
+<g id="node22" class="node">
+<title>c_date</title>
+<ellipse fill="none" stroke="black" cx="199.7" cy="-580.6" rx="38.04" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="199.7" y="-577.6" font-family="Arial" font-size="10.00">created_at</text>
+</g>
+<!-- CUSTOMERS&#45;&gt;c_date -->
+<g id="edge24" class="edge">
+<title>CUSTOMERS-&gt;c_date</title>
+<path fill="none" stroke="black" d="M199.7,-645.26C199.7,-631.65 199.7,-612.67 199.7,-598.99"/>
+</g>
+<!-- MOVIES -->
+<g id="node2" class="node">
+<title>MOVIES</title>
+<polygon fill="#e8f0fe" stroke="black" points="632.14,-847 577.25,-847 577.25,-811 632.14,-811 632.14,-847"/>
+<text xml:space="preserve" text-anchor="start" x="585.25" y="-827" font-family="Arial" font-weight="bold" font-size="10.00">MOVIES</text>
+</g>
+<!-- R_MOV_SHOW -->
+<g id="node11" class="node">
+<title>R_MOV_SHOW</title>
+<polygon fill="#fef7e0" stroke="black" points="781.7,-764.2 750.6,-746.2 781.7,-728.2 812.79,-746.2 781.7,-764.2"/>
+<text xml:space="preserve" text-anchor="middle" x="781.7" y="-743.2" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- MOVIES&#45;&gt;R_MOV_SHOW -->
+<g id="edge5" class="edge">
+<title>MOVIES-&gt;R_MOV_SHOW</title>
+<path fill="none" stroke="black" d="M632.35,-815.37C669.49,-798.42 734.35,-768.82 764.88,-754.87"/>
+<text xml:space="preserve" text-anchor="middle" x="706.3" y="-784.9" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- m_id -->
+<g id="node23" class="node">
+<title>m_id</title>
+<ellipse fill="none" stroke="black" cx="424.7" cy="-746.2" rx="33.69" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="404.69" y="-744.2" font-family="Arial" text-decoration="underline" font-size="10.00">movie_id</text>
+</g>
+<!-- MOVIES&#45;&gt;m_id -->
+<g id="edge25" class="edge">
+<title>MOVIES-&gt;m_id</title>
+<path fill="none" stroke="black" d="M576.96,-815.55C542.25,-799.97 483.3,-773.51 449.84,-758.49"/>
+</g>
+<!-- m_title -->
+<g id="node24" class="node">
+<title>m_title</title>
+<ellipse fill="none" stroke="black" cx="503.7" cy="-746.2" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="503.7" y="-743.2" font-family="Arial" font-size="10.00">title</text>
+</g>
+<!-- MOVIES&#45;&gt;m_title -->
+<g id="edge26" class="edge">
+<title>MOVIES-&gt;m_title</title>
+<path fill="none" stroke="black" d="M583.28,-810.86C564.51,-795.86 537.63,-774.35 520.42,-760.58"/>
+</g>
+<!-- m_dur -->
+<g id="node25" class="node">
+<title>m_dur</title>
+<ellipse fill="none" stroke="black" cx="604.7" cy="-746.2" rx="55.75" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="604.7" y="-743.2" font-family="Arial" font-size="10.00">duration_minutes</text>
+</g>
+<!-- MOVIES&#45;&gt;m_dur -->
+<g id="edge27" class="edge">
+<title>MOVIES-&gt;m_dur</title>
+<path fill="none" stroke="black" d="M604.7,-810.86C604.7,-797.25 604.7,-778.27 604.7,-764.59"/>
+</g>
+<!-- m_genre -->
+<g id="node26" class="node">
+<title>m_genre</title>
+<ellipse fill="none" stroke="black" cx="705.7" cy="-746.2" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="705.7" y="-743.2" font-family="Arial" font-size="10.00">genre</text>
+</g>
+<!-- MOVIES&#45;&gt;m_genre -->
+<g id="edge28" class="edge">
+<title>MOVIES-&gt;m_genre</title>
+<path fill="none" stroke="black" d="M626.11,-810.86C644.88,-795.86 671.76,-774.35 688.97,-760.58"/>
+</g>
+<!-- HALLS -->
+<g id="node3" class="node">
+<title>HALLS</title>
+<polygon fill="#e8f0fe" stroke="black" points="1168.7,-847 1114.7,-847 1114.7,-811 1168.7,-811 1168.7,-847"/>
+<text xml:space="preserve" text-anchor="start" x="1125.03" y="-827" font-family="Arial" font-weight="bold" font-size="10.00">HALLS</text>
+</g>
+<!-- R_HALL_SHOW -->
+<g id="node12" class="node">
+<title>R_HALL_SHOW</title>
+<polygon fill="#fef7e0" stroke="black" points="944.7,-764.2 913.6,-746.2 944.7,-728.2 975.79,-746.2 944.7,-764.2"/>
+<text xml:space="preserve" text-anchor="middle" x="944.7" y="-743.2" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- HALLS&#45;&gt;R_HALL_SHOW -->
+<g id="edge7" class="edge">
+<title>HALLS-&gt;R_HALL_SHOW</title>
+<path fill="none" stroke="black" d="M1114.3,-816.77C1073.18,-799.9 996.64,-768.5 962.24,-754.39"/>
+<text xml:space="preserve" text-anchor="middle" x="1057.49" y="-784.9" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- R_HALL_SEAT -->
+<g id="node13" class="node">
+<title>R_HALL_SEAT</title>
+<polygon fill="#fef7e0" stroke="black" points="1065.7,-764.2 1034.6,-746.2 1065.7,-728.2 1096.79,-746.2 1065.7,-764.2"/>
+<text xml:space="preserve" text-anchor="middle" x="1065.7" y="-743.2" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- HALLS&#45;&gt;R_HALL_SEAT -->
+<g id="edge9" class="edge">
+<title>HALLS-&gt;R_HALL_SEAT</title>
+<path fill="none" stroke="black" d="M1125.58,-810.86C1110.59,-794.93 1088.71,-771.67 1075.96,-758.12"/>
+<text xml:space="preserve" text-anchor="middle" x="1110.75" y="-784.9" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- h_id -->
+<g id="node27" class="node">
+<title>h_id</title>
+<ellipse fill="none" stroke="black" cx="1141.7" cy="-746.2" rx="27.01" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="1127.24" y="-744.2" font-family="Arial" text-decoration="underline" font-size="10.00">hall_id</text>
+</g>
+<!-- HALLS&#45;&gt;h_id -->
+<g id="edge29" class="edge">
+<title>HALLS-&gt;h_id</title>
+<path fill="none" stroke="black" d="M1141.7,-810.86C1141.7,-797.25 1141.7,-778.27 1141.7,-764.59"/>
+</g>
+<!-- h_name -->
+<g id="node28" class="node">
+<title>h_name</title>
+<ellipse fill="none" stroke="black" cx="1223.7" cy="-746.2" rx="37.37" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1223.7" y="-743.2" font-family="Arial" font-size="10.00">hall_name</text>
+</g>
+<!-- HALLS&#45;&gt;h_name -->
+<g id="edge30" class="edge">
+<title>HALLS-&gt;h_name</title>
+<path fill="none" stroke="black" d="M1159.09,-810.86C1173.47,-796.69 1193.74,-776.72 1207.72,-762.94"/>
+</g>
+<!-- h_cap -->
+<g id="node29" class="node">
+<title>h_cap</title>
+<ellipse fill="none" stroke="black" cx="1310.7" cy="-746.2" rx="31.68" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1310.7" y="-743.2" font-family="Arial" font-size="10.00">capacity</text>
+</g>
+<!-- HALLS&#45;&gt;h_cap -->
+<g id="edge31" class="edge">
+<title>HALLS-&gt;h_cap</title>
+<path fill="none" stroke="black" d="M1168.85,-815.02C1201.5,-799.4 1255.8,-773.45 1286.89,-758.58"/>
+</g>
+<!-- SEATS -->
+<g id="node4" class="node">
+<title>SEATS</title>
+<polygon fill="#e8f0fe" stroke="black" points="1213.7,-681.4 1159.7,-681.4 1159.7,-645.4 1213.7,-645.4 1213.7,-681.4"/>
+<text xml:space="preserve" text-anchor="start" x="1170.03" y="-661.4" font-family="Arial" font-weight="bold" font-size="10.00">SEATS</text>
+</g>
+<!-- R_SEAT_SS -->
+<g id="node15" class="node">
+<title>R_SEAT_SS</title>
+<polygon fill="#fef7e0" stroke="black" points="1224.7,-436.6 1153.43,-418.6 1224.7,-400.6 1295.96,-418.6 1224.7,-436.6"/>
+<text xml:space="preserve" text-anchor="middle" x="1224.7" y="-415.6" font-family="Arial" font-size="10.00">BELONGS_TO</text>
+</g>
+<!-- SEATS&#45;&gt;R_SEAT_SS -->
+<g id="edge13" class="edge">
+<title>SEATS-&gt;R_SEAT_SS</title>
+<path fill="none" stroke="black" d="M1213.78,-654.1C1238.53,-644.91 1273.63,-627.45 1289.7,-598.6 1321.71,-541.12 1264.67,-464.84 1237.69,-433.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1301.59" y="-577.9" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- s_id -->
+<g id="node30" class="node">
+<title>s_id</title>
+<ellipse fill="none" stroke="black" cx="1368.7" cy="-580.6" rx="29.01" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="1352.57" y="-578.6" font-family="Arial" text-decoration="underline" font-size="10.00">seat_id</text>
+</g>
+<!-- SEATS&#45;&gt;s_id -->
+<g id="edge32" class="edge">
+<title>SEATS-&gt;s_id</title>
+<path fill="none" stroke="black" d="M1214.14,-660.85C1244.68,-658.02 1294.47,-650.03 1330.7,-627.4 1342.44,-620.07 1352.3,-607.86 1359.03,-597.89"/>
+</g>
+<!-- s_hall_id -->
+<g id="node31" class="node">
+<title>s_hall_id</title>
+<ellipse fill="none" stroke="black" cx="1057.7" cy="-580.6" rx="27.01" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1057.7" y="-577.6" font-family="Arial" font-size="10.00">hall_id</text>
+</g>
+<!-- SEATS&#45;&gt;s_hall_id -->
+<g id="edge33" class="edge">
+<title>SEATS-&gt;s_hall_id</title>
+<path fill="none" stroke="black" d="M1159.34,-645.26C1134.64,-629.79 1098.91,-607.41 1077.05,-593.72"/>
+</g>
+<!-- s_row -->
+<g id="node32" class="node">
+<title>s_row</title>
+<ellipse fill="none" stroke="black" cx="1137.7" cy="-580.6" rx="35.36" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1137.7" y="-577.6" font-family="Arial" font-size="10.00">row_label</text>
+</g>
+<!-- SEATS&#45;&gt;s_row -->
+<g id="edge34" class="edge">
+<title>SEATS-&gt;s_row</title>
+<path fill="none" stroke="black" d="M1176.3,-645.26C1167.88,-631.37 1156.07,-611.9 1147.74,-598.16"/>
+</g>
+<!-- s_num -->
+<g id="node33" class="node">
+<title>s_num</title>
+<ellipse fill="none" stroke="black" cx="1235.7" cy="-580.6" rx="44.72" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1235.7" y="-577.6" font-family="Arial" font-size="10.00">seat_number</text>
+</g>
+<!-- SEATS&#45;&gt;s_num -->
+<g id="edge35" class="edge">
+<title>SEATS-&gt;s_num</title>
+<path fill="none" stroke="black" d="M1197.09,-645.26C1205.46,-631.46 1217.16,-612.16 1225.49,-598.43"/>
+</g>
+<!-- SHOWTIMES -->
+<g id="node5" class="node">
+<title>SHOWTIMES</title>
+<polygon fill="#e8f0fe" stroke="black" points="820.53,-681.4 742.86,-681.4 742.86,-645.4 820.53,-645.4 820.53,-681.4"/>
+<text xml:space="preserve" text-anchor="start" x="750.86" y="-661.4" font-family="Arial" font-weight="bold" font-size="10.00">SHOWTIMES</text>
+</g>
+<!-- R_SHOW_BOOK -->
+<g id="node10" class="node">
+<title>R_SHOW_BOOK</title>
+<polygon fill="#fef7e0" stroke="black" points="839.7,-598.6 808.6,-580.6 839.7,-562.6 870.79,-580.6 839.7,-598.6"/>
+<text xml:space="preserve" text-anchor="middle" x="839.7" y="-577.6" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;R_SHOW_BOOK -->
+<g id="edge3" class="edge">
+<title>SHOWTIMES-&gt;R_SHOW_BOOK</title>
+<path fill="none" stroke="black" d="M794,-645.26C805.04,-629.88 820.97,-607.68 830.82,-593.97"/>
+<text xml:space="preserve" text-anchor="middle" x="816.67" y="-619.3" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- R_SHOW_SS -->
+<g id="node14" class="node">
+<title>R_SHOW_SS</title>
+<polygon fill="#fef7e0" stroke="black" points="998.7,-544.6 967.6,-526.6 998.7,-508.6 1029.79,-526.6 998.7,-544.6"/>
+<text xml:space="preserve" text-anchor="middle" x="998.7" y="-523.6" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;R_SHOW_SS -->
+<g id="edge11" class="edge">
+<title>SHOWTIMES-&gt;R_SHOW_SS</title>
+<path fill="none" stroke="black" d="M811.38,-645.02C831.32,-632.88 857.86,-615.82 879.7,-598.6 897.96,-584.19 898.28,-575.41 917.7,-562.6 937.26,-549.69 962.37,-539.71 979.41,-533.77"/>
+<text xml:space="preserve" text-anchor="middle" x="856.33" y="-619.3" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- st_id -->
+<g id="node34" class="node">
+<title>st_id</title>
+<ellipse fill="none" stroke="black" cx="969.7" cy="-580.6" rx="43.04" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="941.9" y="-578.6" font-family="Arial" text-decoration="underline" font-size="10.00">showtime_id</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;st_id -->
+<g id="edge36" class="edge">
+<title>SHOWTIMES-&gt;st_id</title>
+<path fill="none" stroke="black" d="M820.78,-655.4C846.36,-649.9 880.04,-640.88 907.7,-627.4 923.93,-619.48 940.29,-607.18 952.12,-597.32"/>
+</g>
+<!-- st_movie_id -->
+<g id="node35" class="node">
+<title>st_movie_id</title>
+<ellipse fill="none" stroke="black" cx="496.7" cy="-580.6" rx="33.69" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="496.7" y="-577.6" font-family="Arial" font-size="10.00">movie_id</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;st_movie_id -->
+<g id="edge37" class="edge">
+<title>SHOWTIMES-&gt;st_movie_id</title>
+<path fill="none" stroke="black" d="M742.72,-653.63C694.55,-642.45 610.29,-621.77 539.7,-598.6 534.05,-596.75 528.08,-594.55 522.44,-592.35"/>
+</g>
+<!-- st_hall_id -->
+<g id="node36" class="node">
+<title>st_hall_id</title>
+<ellipse fill="none" stroke="black" cx="575.7" cy="-580.6" rx="27.01" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="575.7" y="-577.6" font-family="Arial" font-size="10.00">hall_id</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;st_hall_id -->
+<g id="edge38" class="edge">
+<title>SHOWTIMES-&gt;st_hall_id</title>
+<path fill="none" stroke="black" d="M742.51,-648.73C707.82,-636.38 655.97,-617.33 611.7,-598.6 606.86,-596.55 601.72,-594.22 596.88,-591.96"/>
+</g>
+<!-- st_time -->
+<g id="node37" class="node">
+<title>st_time</title>
+<ellipse fill="none" stroke="black" cx="656.7" cy="-580.6" rx="36.02" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="656.7" y="-577.6" font-family="Arial" font-size="10.00">start_time</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;st_time -->
+<g id="edge39" class="edge">
+<title>SHOWTIMES-&gt;st_time</title>
+<path fill="none" stroke="black" d="M754.88,-645.07C731.92,-630.23 699.31,-609.15 678.08,-595.42"/>
+</g>
+<!-- st_price -->
+<g id="node38" class="node">
+<title>st_price</title>
+<ellipse fill="none" stroke="black" cx="750.7" cy="-580.6" rx="40.03" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="750.7" y="-577.6" font-family="Arial" font-size="10.00">ticket_price</text>
+</g>
+<!-- SHOWTIMES&#45;&gt;st_price -->
+<g id="edge40" class="edge">
+<title>SHOWTIMES-&gt;st_price</title>
+<path fill="none" stroke="black" d="M775.12,-645.26C769.86,-631.55 762.52,-612.42 757.26,-598.71"/>
+</g>
+<!-- BOOKINGS -->
+<g id="node6" class="node">
+<title>BOOKINGS</title>
+<polygon fill="#e8f0fe" stroke="black" points="644.92,-490.6 574.47,-490.6 574.47,-454.6 644.92,-454.6 644.92,-490.6"/>
+<text xml:space="preserve" text-anchor="start" x="582.47" y="-470.6" font-family="Arial" font-weight="bold" font-size="10.00">BOOKINGS</text>
+</g>
+<!-- R_BOOK_SS -->
+<g id="node16" class="node">
+<title>R_BOOK_SS</title>
+<polygon fill="#fef7e0" stroke="black" points="948.7,-382.6 917.6,-364.6 948.7,-346.6 979.79,-364.6 948.7,-382.6"/>
+<text xml:space="preserve" text-anchor="middle" x="948.7" y="-361.6" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- BOOKINGS&#45;&gt;R_BOOK_SS -->
+<g id="edge15" class="edge">
+<title>BOOKINGS-&gt;R_BOOK_SS</title>
+<path fill="none" stroke="black" d="M645.38,-469.59C707.83,-465.63 834.05,-455.5 873.7,-436.6 902.34,-422.94 927.23,-394.23 939.86,-377.81"/>
+<text xml:space="preserve" text-anchor="middle" x="927.34" y="-415.9" font-family="Arial" font-size="9.00">0..1</text>
+</g>
+<!-- R_BOOK_TICK -->
+<g id="node17" class="node">
+<title>R_BOOK_TICK</title>
+<polygon fill="#fef7e0" stroke="black" points="845.7,-328.6 814.6,-310.6 845.7,-292.6 876.79,-310.6 845.7,-328.6"/>
+<text xml:space="preserve" text-anchor="middle" x="845.7" y="-307.6" font-family="Arial" font-size="10.00">HAS</text>
+</g>
+<!-- BOOKINGS&#45;&gt;R_BOOK_TICK -->
+<g id="edge17" class="edge">
+<title>BOOKINGS-&gt;R_BOOK_TICK</title>
+<path fill="none" stroke="black" d="M645.09,-470.35C699.33,-466.29 801.37,-449.62 845.7,-382.6 856.71,-365.94 853.79,-341.94 850.15,-326.55"/>
+<text xml:space="preserve" text-anchor="middle" x="833.33" y="-415.9" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- b_id -->
+<g id="node39" class="node">
+<title>b_id</title>
+<ellipse fill="none" stroke="black" cx="189.7" cy="-364.6" rx="38.71" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="165.51" y="-362.6" font-family="Arial" text-decoration="underline" font-size="10.00">booking_id</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_id -->
+<g id="edge41" class="edge">
+<title>BOOKINGS-&gt;b_id</title>
+<path fill="none" stroke="black" d="M574.05,-469.04C526.55,-465.03 440.18,-455.69 368.7,-436.6 312.65,-421.64 250.36,-394.34 216.02,-378.31"/>
+</g>
+<!-- b_cust_id -->
+<g id="node40" class="node">
+<title>b_cust_id</title>
+<ellipse fill="none" stroke="black" cx="288.7" cy="-364.6" rx="42.37" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="288.7" y="-361.6" font-family="Arial" font-size="10.00">customer_id</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_cust_id -->
+<g id="edge42" class="edge">
+<title>BOOKINGS-&gt;b_cust_id</title>
+<path fill="none" stroke="black" d="M574.13,-464.54C544.53,-458.3 501.44,-448.38 464.7,-436.6 411.36,-419.51 351.25,-393.81 316.88,-378.47"/>
+</g>
+<!-- b_showtime_id -->
+<g id="node41" class="node">
+<title>b_showtime_id</title>
+<ellipse fill="none" stroke="black" cx="391.7" cy="-364.6" rx="43.04" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="391.7" y="-361.6" font-family="Arial" font-size="10.00">showtime_id</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_showtime_id -->
+<g id="edge43" class="edge">
+<title>BOOKINGS-&gt;b_showtime_id</title>
+<path fill="none" stroke="black" d="M574.18,-454.33C530.75,-433.21 458.18,-397.93 418.91,-378.83"/>
+</g>
+<!-- b_idem -->
+<g id="node42" class="node">
+<title>b_idem</title>
+<ellipse fill="none" stroke="black" cx="508.7" cy="-364.6" rx="56.42" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="508.7" y="-361.6" font-family="Arial" font-size="10.00">idempotency_key</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_idem -->
+<g id="edge44" class="edge">
+<title>BOOKINGS-&gt;b_idem</title>
+<path fill="none" stroke="black" d="M593.47,-454.57C574.51,-434.67 543.35,-401.97 524.55,-382.24"/>
+</g>
+<!-- b_stat -->
+<g id="node43" class="node">
+<title>b_stat</title>
+<ellipse fill="none" stroke="black" cx="609.7" cy="-364.6" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="609.7" y="-361.6" font-family="Arial" font-size="10.00">status</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_stat -->
+<g id="edge45" class="edge">
+<title>BOOKINGS-&gt;b_stat</title>
+<path fill="none" stroke="black" d="M609.7,-454.57C609.7,-434.91 609.7,-402.73 609.7,-382.94"/>
+</g>
+<!-- b_total -->
+<g id="node44" class="node">
+<title>b_total</title>
+<ellipse fill="none" stroke="black" cx="698.7" cy="-364.6" rx="44.39" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="698.7" y="-361.6" font-family="Arial" font-size="10.00">total_amount</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_total -->
+<g id="edge46" class="edge">
+<title>BOOKINGS-&gt;b_total</title>
+<path fill="none" stroke="black" d="M623.99,-454.57C640.8,-434.55 668.48,-401.58 685.02,-381.89"/>
+</g>
+<!-- b_date -->
+<g id="node45" class="node">
+<title>b_date</title>
+<ellipse fill="none" stroke="black" cx="798.7" cy="-364.6" rx="38.04" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="798.7" y="-361.6" font-family="Arial" font-size="10.00">created_at</text>
+</g>
+<!-- BOOKINGS&#45;&gt;b_date -->
+<g id="edge47" class="edge">
+<title>BOOKINGS-&gt;b_date</title>
+<path fill="none" stroke="black" d="M640.48,-454.33C678.03,-433.27 740.71,-398.12 774.81,-378.99"/>
+</g>
+<!-- SHOWTIME_SEATS -->
+<g id="node7" class="node">
+<title>SHOWTIME_SEATS</title>
+<polygon fill="#e8f0fe" stroke="black" points="1137.64,-274.6 1027.75,-274.6 1027.75,-238.6 1137.64,-238.6 1137.64,-274.6"/>
+<text xml:space="preserve" text-anchor="start" x="1035.75" y="-254.6" font-family="Arial" font-weight="bold" font-size="10.00">SHOWTIME_SEATS</text>
+</g>
+<!-- R_SS_TICK -->
+<g id="node18" class="node">
+<title>R_SS_TICK</title>
+<polygon fill="#fef7e0" stroke="black" points="1382.7,-191.8 1351.14,-173.8 1382.7,-155.8 1414.25,-173.8 1382.7,-191.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1382.7" y="-170.8" font-family="Arial" font-size="10.00">FOR</text>
+</g>
+<!-- SHOWTIME_SEATS&#45;&gt;R_SS_TICK -->
+<g id="edge19" class="edge">
+<title>SHOWTIME_SEATS-&gt;R_SS_TICK</title>
+<path fill="none" stroke="black" d="M1137.95,-244.53C1190.86,-233.34 1272.62,-214.48 1341.7,-191.8 1349.75,-189.16 1358.45,-185.64 1365.76,-182.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1281.15" y="-212.5" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- ss_pk1 -->
+<g id="node46" class="node">
+<title>ss_pk1</title>
+<ellipse fill="none" stroke="black" cx="906.7" cy="-173.8" rx="43.04" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="878.9" y="-171.8" font-family="Arial" text-decoration="underline" font-size="10.00">showtime_id</text>
+</g>
+<!-- SHOWTIME_SEATS&#45;&gt;ss_pk1 -->
+<g id="edge48" class="edge">
+<title>SHOWTIME_SEATS-&gt;ss_pk1</title>
+<path fill="none" stroke="black" d="M1044.94,-238.27C1011.91,-223.1 964.68,-201.42 934.86,-187.73"/>
+</g>
+<!-- ss_pk2 -->
+<g id="node47" class="node">
+<title>ss_pk2</title>
+<ellipse fill="none" stroke="black" cx="996.7" cy="-173.8" rx="29.01" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="980.57" y="-171.8" font-family="Arial" text-decoration="underline" font-size="10.00">seat_id</text>
+</g>
+<!-- SHOWTIME_SEATS&#45;&gt;ss_pk2 -->
+<g id="edge49" class="edge">
+<title>SHOWTIME_SEATS-&gt;ss_pk2</title>
+<path fill="none" stroke="black" d="M1064.46,-238.46C1048.97,-223.92 1027,-203.27 1012.31,-189.47"/>
+</g>
+<!-- ss_booking_id -->
+<g id="node48" class="node">
+<title>ss_booking_id</title>
+<ellipse fill="none" stroke="black" cx="1082.7" cy="-173.8" rx="38.71" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1082.7" y="-170.8" font-family="Arial" font-size="10.00">booking_id</text>
+</g>
+<!-- SHOWTIME_SEATS&#45;&gt;ss_booking_id -->
+<g id="edge50" class="edge">
+<title>SHOWTIME_SEATS-&gt;ss_booking_id</title>
+<path fill="none" stroke="black" d="M1082.7,-238.46C1082.7,-224.85 1082.7,-205.87 1082.7,-192.19"/>
+</g>
+<!-- ss_stat -->
+<g id="node49" class="node">
+<title>ss_stat</title>
+<ellipse fill="none" stroke="black" cx="1179.7" cy="-173.8" rx="40.38" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1179.7" y="-170.8" font-family="Arial" font-size="10.00">seat_status</text>
+</g>
+<!-- SHOWTIME_SEATS&#45;&gt;ss_stat -->
+<g id="edge51" class="edge">
+<title>SHOWTIME_SEATS-&gt;ss_stat</title>
+<path fill="none" stroke="black" d="M1103.27,-238.46C1120.39,-224.2 1144.57,-204.06 1161.12,-190.27"/>
+</g>
+<!-- ss_res -->
+<g id="node50" class="node">
+<title>ss_res</title>
+<ellipse fill="none" stroke="black" cx="1285.7" cy="-173.8" rx="47.39" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1285.7" y="-170.8" font-family="Arial" font-size="10.00">reserved_until</text>
+</g>
+<!-- SHOWTIME_SEATS&#45;&gt;ss_res -->
+<g id="edge52" class="edge">
+<title>SHOWTIME_SEATS-&gt;ss_res</title>
+<path fill="none" stroke="black" d="M1126.24,-238.27C1164.57,-223.01 1219.48,-201.16 1253.84,-187.48"/>
+</g>
+<!-- TICKETS -->
+<g id="node8" class="node">
+<title>TICKETS</title>
+<polygon fill="#e8f0fe" stroke="black" points="881.08,-109 822.31,-109 822.31,-73 881.08,-73 881.08,-109"/>
+<text xml:space="preserve" text-anchor="start" x="830.31" y="-89" font-family="Arial" font-weight="bold" font-size="10.00">TICKETS</text>
+</g>
+<!-- t_id -->
+<g id="node51" class="node">
+<title>t_id</title>
+<ellipse fill="none" stroke="black" cx="713.7" cy="-18" rx="31.68" ry="18"/>
+<text xml:space="preserve" text-anchor="start" x="695.35" y="-16" font-family="Arial" text-decoration="underline" font-size="10.00">ticket_id</text>
+</g>
+<!-- TICKETS&#45;&gt;t_id -->
+<g id="edge53" class="edge">
+<title>TICKETS-&gt;t_id</title>
+<path fill="none" stroke="black" d="M822.09,-74.77C796.43,-61.57 759.84,-42.74 736.43,-30.7"/>
+</g>
+<!-- t_booking_id -->
+<g id="node52" class="node">
+<title>t_booking_id</title>
+<ellipse fill="none" stroke="black" cx="801.7" cy="-18" rx="38.71" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="801.7" y="-15" font-family="Arial" font-size="10.00">booking_id</text>
+</g>
+<!-- TICKETS&#45;&gt;t_booking_id -->
+<g id="edge54" class="edge">
+<title>TICKETS-&gt;t_booking_id</title>
+<path fill="none" stroke="black" d="M839.59,-72.81C831.61,-61.49 821.23,-46.73 813.34,-35.54"/>
+</g>
+<!-- t_showtime_id -->
+<g id="node53" class="node">
+<title>t_showtime_id</title>
+<ellipse fill="none" stroke="black" cx="901.7" cy="-18" rx="43.04" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="901.7" y="-15" font-family="Arial" font-size="10.00">showtime_id</text>
+</g>
+<!-- TICKETS&#45;&gt;t_showtime_id -->
+<g id="edge55" class="edge">
+<title>TICKETS-&gt;t_showtime_id</title>
+<path fill="none" stroke="black" d="M863.8,-72.81C871.78,-61.49 882.16,-46.73 890.05,-35.54"/>
+</g>
+<!-- t_seat_id -->
+<g id="node54" class="node">
+<title>t_seat_id</title>
+<ellipse fill="none" stroke="black" cx="991.7" cy="-18" rx="29.01" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="991.7" y="-15" font-family="Arial" font-size="10.00">seat_id</text>
+</g>
+<!-- TICKETS&#45;&gt;t_seat_id -->
+<g id="edge56" class="edge">
+<title>TICKETS-&gt;t_seat_id</title>
+<path fill="none" stroke="black" d="M881.39,-74.94C907.87,-61.51 946.04,-42.15 969.83,-30.09"/>
+</g>
+<!-- R_CUST_BOOK&#45;&gt;BOOKINGS -->
+<g id="edge2" class="edge">
+<title>R_CUST_BOOK-&gt;BOOKINGS</title>
+<path fill="none" stroke="black" d="M321.82,-571.72C375.66,-553.37 509.72,-507.67 574.1,-485.73"/>
+<text xml:space="preserve" text-anchor="middle" x="503.47" y="-523.9" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_SHOW_BOOK&#45;&gt;BOOKINGS -->
+<g id="edge4" class="edge">
+<title>R_SHOW_BOOK-&gt;BOOKINGS</title>
+<path fill="none" stroke="black" d="M823.15,-571.98C786.07,-554.89 695.61,-513.19 645.16,-489.94"/>
+<text xml:space="preserve" text-anchor="middle" x="761.98" y="-523.9" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_MOV_SHOW&#45;&gt;SHOWTIMES -->
+<g id="edge6" class="edge">
+<title>R_MOV_SHOW-&gt;SHOWTIMES</title>
+<path fill="none" stroke="black" d="M781.7,-727.67C781.7,-714.11 781.7,-695.44 781.7,-681.9"/>
+<text xml:space="preserve" text-anchor="middle" x="784.94" y="-702.1" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_HALL_SHOW&#45;&gt;SHOWTIMES -->
+<g id="edge8" class="edge">
+<title>R_HALL_SHOW-&gt;SHOWTIMES</title>
+<path fill="none" stroke="black" d="M928.47,-737.16C902.62,-724.34 851.49,-699 816.94,-681.87"/>
+<text xml:space="preserve" text-anchor="middle" x="876.2" y="-702.1" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_HALL_SEAT&#45;&gt;SEATS -->
+<g id="edge10" class="edge">
+<title>R_HALL_SEAT-&gt;SEATS</title>
+<path fill="none" stroke="black" d="M1079.58,-735.93C1099.32,-722.75 1135.86,-698.35 1160.71,-681.75"/>
+<text xml:space="preserve" text-anchor="middle" x="1136.69" y="-702.1" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_SHOW_SS&#45;&gt;SHOWTIME_SEATS -->
+<g id="edge12" class="edge">
+<title>R_SHOW_SS-&gt;SHOWTIME_SEATS</title>
+<path fill="none" stroke="black" d="M1003.33,-510.81C1017.74,-464.83 1061.72,-324.53 1077.22,-275.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1040.51" y="-415.9" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_SEAT_SS&#45;&gt;SHOWTIME_SEATS -->
+<g id="edge14" class="edge">
+<title>R_SEAT_SS-&gt;SHOWTIME_SEATS</title>
+<path fill="none" stroke="black" d="M1212.09,-403.4C1186.03,-374.03 1126.27,-306.7 1098.03,-274.87"/>
+<text xml:space="preserve" text-anchor="middle" x="1194.68" y="-361.9" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_BOOK_SS&#45;&gt;SHOWTIME_SEATS -->
+<g id="edge16" class="edge">
+<title>R_BOOK_SS-&gt;SHOWTIME_SEATS</title>
+<path fill="none" stroke="black" d="M959.79,-352.66C974.73,-338.18 1002.41,-312.2 1028.2,-292.6 1036.25,-286.48 1045.38,-280.33 1053.83,-274.94"/>
+<text xml:space="preserve" text-anchor="middle" x="1031.45" y="-307.9" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_BOOK_TICK&#45;&gt;TICKETS -->
+<g id="edge18" class="edge">
+<title>R_BOOK_TICK-&gt;TICKETS</title>
+<path fill="none" stroke="black" d="M846.17,-292.53C847.28,-251.95 850.09,-150.1 851.22,-109.3"/>
+<text xml:space="preserve" text-anchor="middle" x="851.62" y="-212.5" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_SS_TICK&#45;&gt;TICKETS -->
+<g id="edge20" class="edge">
+<title>R_SS_TICK-&gt;TICKETS</title>
+<path fill="none" stroke="black" d="M1366.29,-164.83C1358.92,-161.56 1350.03,-158.03 1341.7,-155.8 1171.38,-110.26 958.75,-96.72 881.49,-93.15"/>
+<text xml:space="preserve" text-anchor="middle" x="1265.58" y="-129.7" font-family="Arial" font-size="9.00">1</text>
+</g>
+</g>
+</svg>
