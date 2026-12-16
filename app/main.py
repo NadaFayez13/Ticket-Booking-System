@@ -1,11 +1,12 @@
 from fastapi import FastAPI
 
 from app.database import get_connection
-from app.routes import events, seats
+from app.routes import bookings, events, seats
 
 app = FastAPI(title="Cinema Booking API")
 app.include_router(events.router)
 app.include_router(seats.router)
+app.include_router(bookings.router)
 
 
 @app.get("/health")
