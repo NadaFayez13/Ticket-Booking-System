@@ -1,0 +1,4 @@
+﻿id	address	sql_address	build	started_at	updated_at	locality	is_available	is_live
+1	node1:26257	node1:26257	v23.1.30	2026-12-21 16:22:07.533591 +0000 UTC	2026-12-21 18:51:53.817438 +0000 UTC		true	true
+2	node3:26257	node3:26257	v23.1.30	2026-12-21 16:22:09.312369 +0000 UTC	2026-12-21 18:51:52.515286 +0000 UTC		true	true
+3	node2:26257	node2:26257	v23.1.30	2026-12-21 18:04:34.144342 +0000 UTC	2026-12-21 18:51:53.237558 +0000 UTC		true	true

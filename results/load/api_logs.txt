@@ -1,0 +1,166 @@
+﻿INFO:     172.24.0.1:56522 - "POST /bookings HTTP/1.1" 201 Created
+docker : WARNING:  event=db_retry operation=create_booking reason=serialization 
+retry_number=1 delay_ms=100
+At line:1 char:14
++ $retryLogs = docker logs --since $startTime cinema-api 2>&1
++              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING:  event...=1 delay_ms=100:String) [], R 
+   emoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:     event=db_retry_success operation=create_booking retries=1
+INFO:     172.24.0.1:56558 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56536 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56584 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56544 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56562 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56576 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56608 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56616 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56624 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56586 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56594 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56696 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56656 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56620 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56640 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56672 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56652 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56680 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56584 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56686 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56732 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56536 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56586 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56748 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56544 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56710 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56608 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56558 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56522 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56724 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56616 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56576 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56640 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56746 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56562 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56760 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56772 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56780 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56624 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56656 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56766 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56584 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56696 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56768 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56620 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56686 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56794 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56594 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56544 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56828 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56856 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56640 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56652 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56672 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56710 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56808 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56536 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56680 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56608 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56844 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56746 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56558 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56576 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56522 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56824 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56586 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56562 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56696 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56748 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56584 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56732 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56772 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56616 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56780 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56860 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56900 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56878 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56724 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56544 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56760 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56864 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56916 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56886 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56656 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56766 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56686 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56594 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56986 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56794 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57032 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57048 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56994 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56922 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56938 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56620 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56768 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57076 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57152 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56942 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57146 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56954 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56970 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56624 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:56988 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57010 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57132 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57064 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57172 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57020 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57156 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57174 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57180 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57068 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57106 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57030 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57162 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57192 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57222 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57210 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57228 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57218 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57092 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57200 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57120 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57252 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57166 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57176 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57288 - "POST /bookings HTTP/1.1" 201 Created
+WARNING:  event=db_retry operation=create_booking reason=serialization retry_number=1 
+delay_ms=100
+INFO:     172.24.0.1:57276 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     event=db_retry_success operation=create_booking retries=1
+WARNING:  event=db_retry operation=create_booking reason=serialization retry_number=1 
+delay_ms=100
+INFO:     event=db_retry_success operation=create_booking retries=1
+INFO:     172.24.0.1:57262 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57342 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57360 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57370 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57248 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57334 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57244 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57426 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57416 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57442 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57454 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57324 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57308 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57296 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57406 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57412 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57344 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57380 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57394 - "POST /bookings HTTP/1.1" 201 Created
+INFO:     172.24.0.1:57372 - "POST /bookings HTTP/1.1" 201 Created

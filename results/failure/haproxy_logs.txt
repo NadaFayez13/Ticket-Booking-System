@@ -1,0 +1,87 @@
+﻿172.24.0.6:42518 [21/Dec/2026:18:04:01.640] cockroach_sql cockroach_nodes/node1 1/0/56 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:42526 [21/Dec/2026:18:04:01.642] cockroach_sql cockroach_nodes/node2 1/0/60 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:42550 [21/Dec/2026:18:04:02.699] cockroach_sql cockroach_nodes/node1 1/0/26 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:42540 [21/Dec/2026:18:04:02.698] cockroach_sql cockroach_nodes/node3 1/0/40 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:42560 [21/Dec/2026:18:04:03.740] cockroach_sql cockroach_nodes/node2 1/0/61 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:42572 [21/Dec/2026:18:04:03.764] cockroach_sql cockroach_nodes/node3 1/0/61 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:42578 [21/Dec/2026:18:04:04.801] cockroach_sql cockroach_nodes/node1 1/0/29 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:42586 [21/Dec/2026:18:04:04.818] cockroach_sql cockroach_nodes/node2 1/0/36 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37052 [21/Dec/2026:18:04:05.845] cockroach_sql cockroach_nodes/node3 1/0/29 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37058 [21/Dec/2026:18:04:05.871] cockroach_sql cockroach_nodes/node1 1/0/25 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37066 [21/Dec/2026:18:04:06.918] cockroach_sql cockroach_nodes/node2 1/0/38 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37082 [21/Dec/2026:18:04:06.931] cockroach_sql cockroach_nodes/node3 1/0/42 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37086 [21/Dec/2026:18:04:07.970] cockroach_sql cockroach_nodes/node1 1/0/28 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37102 [21/Dec/2026:18:04:07.994] cockroach_sql cockroach_nodes/node2 1/0/38 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37112 [21/Dec/2026:18:04:09.031] cockroach_sql cockroach_nodes/node3 1/0/46 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37116 [21/Dec/2026:18:04:09.043] cockroach_sql cockroach_nodes/node1 1/0/36 1307 -- 1/1/0/0/0 0/0
+docker : [WARNING]  (8) : Server cockroach_nodes/node2 is DOWN, reason: Layer4 timeout, 
+info: " at initial connection step of tcp-check", check duration: 2003ms. 2 active and 0 
+backup servers left. 4 sessions active, 0 requeued, 0 remaining in queue.
+At line:1 char:1
++ docker logs --since $failureStart cinema-haproxy 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WARNING]  (8) ...ining in queue.:String) [], R 
+   emoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+172.24.0.6:37124 [21/Dec/2026:18:04:10.079] cockroach_sql cockroach_nodes/node2 1/0/49 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37140 [21/Dec/2026:18:04:10.119] cockroach_sql cockroach_nodes/node3 1/0/52 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37146 [21/Dec/2026:18:04:11.136] cockroach_sql cockroach_nodes/node1 1/0/22 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37150 [21/Dec/2026:18:04:11.167] cockroach_sql cockroach_nodes/node2 1/0/36 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:37168 [21/Dec/2026:18:04:12.196] cockroach_sql cockroach_nodes/node1 1/0/23 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37158 [21/Dec/2026:18:04:12.190] cockroach_sql cockroach_nodes/node3 1/0/36 1307 -- 1/1/0/0/0 0/0
+[WARNING]  (8) : Server cockroach_nodes/node2 is UP, reason: Layer4 check passed, check 
+duration: 0ms. 3 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+172.24.0.6:37194 [21/Dec/2026:18:04:13.421] cockroach_sql cockroach_nodes/node3 1/0/28 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:37198 [21/Dec/2026:18:04:14.520] cockroach_sql cockroach_nodes/node1 1/0/22 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:35168 [21/Dec/2026:18:04:18.507] cockroach_sql cockroach_nodes/node3 1/0/22 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:35170 [21/Dec/2026:18:04:19.550] cockroach_sql cockroach_nodes/node1 1/0/19 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:35186 [21/Dec/2026:18:04:20.719] cockroach_sql cockroach_nodes/node3 1/0/32 1307 -- 4/4/3/0/0 0/0
+172.24.0.6:35188 [21/Dec/2026:18:04:21.763] cockroach_sql cockroach_nodes/node1 1/0/17 1307 -- 4/4/3/0/0 0/0
+Server cockroach_nodes/node2 is DOWN, reason: Layer4 timeout, info: " at initial connection step of tcp-check", check duration: 2003ms. 2 active and 0 backup servers left. 4 sessions active, 0 requeued, 0 remaining in queue.
+172.24.0.6:37178 [21/Dec/2026:18:04:13.404] cockroach_sql cockroach_nodes/node2 1/-1/12017 0 sC 4/4/3/3/3 0/0
+172.24.0.6:35210 [21/Dec/2026:18:04:25.724] cockroach_sql cockroach_nodes/node3 1/0/23 1307 -- 4/4/3/0/0 0/0
+172.24.0.6:40330 [21/Dec/2026:18:04:26.754] cockroach_sql cockroach_nodes/node1 1/0/20 1307 -- 4/4/3/0/0 0/0
+172.24.0.6:37210 [21/Dec/2026:18:04:15.616] cockroach_sql cockroach_nodes/node2 1/-1/12008 0 sC 3/3/2/2/3 0/0
+172.24.0.6:40340 [21/Dec/2026:18:04:27.819] cockroach_sql cockroach_nodes/node3 1/0/25 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40354 [21/Dec/2026:18:04:27.929] cockroach_sql cockroach_nodes/node1 1/0/19 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40370 [21/Dec/2026:18:04:28.883] cockroach_sql cockroach_nodes/node3 1/0/25 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40382 [21/Dec/2026:18:04:28.950] cockroach_sql cockroach_nodes/node1 1/0/16 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40390 [21/Dec/2026:18:04:29.948] cockroach_sql cockroach_nodes/node3 1/0/37 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40400 [21/Dec/2026:18:04:30.014] cockroach_sql cockroach_nodes/node1 1/0/17 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40414 [21/Dec/2026:18:04:31.027] cockroach_sql cockroach_nodes/node3 1/0/25 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40424 [21/Dec/2026:18:04:31.077] cockroach_sql cockroach_nodes/node1 1/0/17 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40426 [21/Dec/2026:18:04:32.092] cockroach_sql cockroach_nodes/node3 1/0/25 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:40442 [21/Dec/2026:18:04:32.135] cockroach_sql cockroach_nodes/node1 1/0/28 1307 -- 3/3/2/0/0 0/0
+172.24.0.6:35174 [21/Dec/2026:18:04:20.621] cockroach_sql cockroach_nodes/node2 1/-1/12015 0 sC 2/2/1/1/3 0/0
+172.24.0.6:35204 [21/Dec/2026:18:04:22.828] cockroach_sql cockroach_nodes/node2 1/-1/10022 0 sC 1/1/0/0/3 0/0
+172.24.0.6:40454 [21/Dec/2026:18:04:33.164] cockroach_sql cockroach_nodes/node3 1/0/29 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:40464 [21/Dec/2026:18:04:33.212] cockroach_sql cockroach_nodes/node1 1/0/29 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:40472 [21/Dec/2026:18:04:34.232] cockroach_sql cockroach_nodes/node3 1/0/24 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:40478 [21/Dec/2026:18:04:34.276] cockroach_sql cockroach_nodes/node1 1/0/43 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:40488 [21/Dec/2026:18:04:35.296] cockroach_sql cockroach_nodes/node3 1/0/31 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:40502 [21/Dec/2026:18:04:35.316] cockroach_sql cockroach_nodes/node1 1/0/23 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:47994 [21/Dec/2026:18:04:36.377] cockroach_sql cockroach_nodes/node1 1/0/17 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:47982 [21/Dec/2026:18:04:36.376] cockroach_sql cockroach_nodes/node3 1/0/26 1307 -- 1/1/0/0/0 0/0
+Server cockroach_nodes/node2 is UP, reason: Layer4 check passed, check duration: 0ms. 3 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+172.24.0.6:47998 [21/Dec/2026:18:04:37.442] cockroach_sql cockroach_nodes/node1 1/0/20 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:47996 [21/Dec/2026:18:04:37.441] cockroach_sql cockroach_nodes/node3 1/0/32 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48008 [21/Dec/2026:18:04:38.505] cockroach_sql cockroach_nodes/node3 1/0/33 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:48010 [21/Dec/2026:18:04:38.520] cockroach_sql cockroach_nodes/node1 1/0/23 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48026 [21/Dec/2026:18:04:39.582] cockroach_sql cockroach_nodes/node3 1/0/42 1307 -- 2/2/1/0/0 0/0
+172.24.0.6:48018 [21/Dec/2026:18:04:39.581] cockroach_sql cockroach_nodes/node2 1/0/126 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48034 [21/Dec/2026:18:04:40.625] cockroach_sql cockroach_nodes/node1 1/0/18 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48042 [21/Dec/2026:18:04:40.702] cockroach_sql cockroach_nodes/node2 1/0/29 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48052 [21/Dec/2026:18:04:41.688] cockroach_sql cockroach_nodes/node3 1/0/27 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48064 [21/Dec/2026:18:04:41.780] cockroach_sql cockroach_nodes/node1 1/0/25 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48080 [21/Dec/2026:18:04:42.876] cockroach_sql cockroach_nodes/node2 1/0/52 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48094 [21/Dec/2026:18:04:42.963] cockroach_sql cockroach_nodes/node3 1/0/44 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48108 [21/Dec/2026:18:04:43.960] cockroach_sql cockroach_nodes/node1 1/0/24 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48124 [21/Dec/2026:18:04:44.043] cockroach_sql cockroach_nodes/node2 1/0/49 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48138 [21/Dec/2026:18:04:45.051] cockroach_sql cockroach_nodes/node3 1/0/29 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:48152 [21/Dec/2026:18:04:45.122] cockroach_sql cockroach_nodes/node1 1/0/23 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:59654 [21/Dec/2026:18:04:46.147] cockroach_sql cockroach_nodes/node2 1/0/34 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:59662 [21/Dec/2026:18:04:46.215] cockroach_sql cockroach_nodes/node3 1/0/34 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:59668 [21/Dec/2026:18:04:47.239] cockroach_sql cockroach_nodes/node1 1/0/19 1307 -- 1/1/0/0/0 0/0
+172.24.0.6:59678 [21/Dec/2026:18:04:47.319] cockroach_sql cockroach_nodes/node2 1/0/43 1307 -- 1/1/0/0/0 0/0
+172.24.0.1:36034 [21/Dec/2026:18:04:47.811] cockroach_sql cockroach_nodes/node3 1/0/12 6471 -- 1/1/0/0/0 0/0

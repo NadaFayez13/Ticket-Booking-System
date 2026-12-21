@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "baseline",
+    "elapsed_seconds": 0.001
+  },
+  {
+    "phase": "failure_transition",
+    "elapsed_seconds": 10.004
+  },
+  {
+    "phase": "degraded",
+    "elapsed_seconds": 10.67
+  },
+  {
+    "phase": "recovery",
+    "elapsed_seconds": 30.671
+  }
+]

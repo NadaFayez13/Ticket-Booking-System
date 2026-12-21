@@ -1,0 +1,6 @@
+﻿CONTAINER ID   NAME             CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+d98a14ca145c   node1            16.61%    576MiB / 7.429GiB     7.57%     363MB / 607MB     30.5MB / 2.86GB   20
+6c2c555843bb   node2            32.52%    358.5MiB / 7.429GiB   4.71%     100MB / 140MB     1.9MB / 962MB     19
+92f6ec61ed4b   node3            14.32%    534.1MiB / 7.429GiB   7.02%     394MB / 247MB     20.3MB / 2.89GB   19
+822fea199d9e   cinema-api       0.16%     48.5MiB / 7.429GiB    0.64%     695kB / 689kB     3.51MB / 0B       7
+67c34d33927e   cinema-haproxy   0.04%     23.19MiB / 7.429GiB   0.30%     2.41MB / 3.29MB   0B / 0B           13
