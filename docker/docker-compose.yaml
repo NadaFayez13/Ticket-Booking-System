@@ -4,7 +4,7 @@ services:
     container_name: node1
     hostname: node1
     ports:
-      - "8080:8080"
+      - "${NODE1_UI_PORT:-8080}:8080"
     volumes:
       - "node1:/cockroach/cockroach-data"
     command: start --insecure --join=node1,node2,node3

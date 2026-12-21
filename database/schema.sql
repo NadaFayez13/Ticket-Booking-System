@@ -75,7 +75,7 @@ CREATE TABLE IF NOT EXISTS showtime_seats (
     CONSTRAINT fk_showtime_seats_booking_showtime
         FOREIGN KEY (booking_id, showtime_id)
         REFERENCES bookings (booking_id, showtime_id)
-        ON DELETE SET NULL,
+        ON DELETE NO ACTION,
     INDEX idx_showtime_seats_booking (booking_id)
 );
 
