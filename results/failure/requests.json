@@ -1,0 +1,614 @@
+[
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "f432b947-b339-4df2-867f-5488caaefcc8",
+    "seat_id": "1ae7303e-355b-45de-b3e8-16fb883f7b3a",
+    "booking_id": "7d9414b3-96bb-4c91-a1b4-971deb91a3eb",
+    "status": 201,
+    "latency_ms": 102.75
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "427e8501-2804-4f83-8a1c-91e03a37c3ee",
+    "seat_id": "8d630fdc-9306-4cef-a13d-3e6b872c2255",
+    "booking_id": "70bf6893-9493-4518-b155-82e8b837bd31",
+    "status": 201,
+    "latency_ms": 106.88
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "6691eedb-441b-4a77-95a6-686c5fd2d9e6",
+    "seat_id": "be6fc82f-315f-43b4-b98b-34cf39401f81",
+    "booking_id": "1b1bad1c-c8d5-4df1-af24-1bf8699a4c64",
+    "status": 201,
+    "latency_ms": 33.54
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "16c09a5f-98ed-40c8-82e2-57ced2ba881e",
+    "seat_id": "fd4b23e0-d762-49eb-a351-909d74e0795a",
+    "booking_id": "7155375b-3530-434f-b731-9ec98ec9b746",
+    "status": 201,
+    "latency_ms": 47.25
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "1c656fd2-cc75-4ef0-ae5e-8c613d9c4b0b",
+    "seat_id": "1fb633a6-81e0-43b8-92b1-3f6425997e58",
+    "booking_id": "9a55729e-c61d-4ab0-a7bd-03550ee21dba",
+    "status": 201,
+    "latency_ms": 73.07
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "c1addc90-14df-45e0-9bc9-320238bcf0c7",
+    "seat_id": "90893c7a-7e48-4261-8dd8-4ee4c330801f",
+    "booking_id": "a72fed3b-d3d4-40ab-ae44-ca988af7234b",
+    "status": 201,
+    "latency_ms": 111.09
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "46ff2eca-1941-4bb1-a1ec-221ff06c767c",
+    "seat_id": "5e2ce2ef-849f-4291-95e1-5747acb6b7c9",
+    "booking_id": "a5028bbf-1433-41f2-82ba-79539e5159c7",
+    "status": 201,
+    "latency_ms": 34.31
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "7da2662c-e87d-4b05-9024-3f1c68d2e49f",
+    "seat_id": "3cad36dd-ff97-45a6-b9bf-40fdee604c2d",
+    "booking_id": "23993ce6-3c07-4f25-9ea9-adfe33d4fd63",
+    "status": 201,
+    "latency_ms": 43.46
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "89ba1f84-ad7a-4c59-a3bb-3d17e5d7e521",
+    "seat_id": "55d96dd1-902f-43d1-8132-be50f9593fa3",
+    "booking_id": "65743540-2cae-4a46-89a7-a041fad1c131",
+    "status": 201,
+    "latency_ms": 34.67
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "8e4c2358-8ed6-462f-8864-aec44e589a0a",
+    "seat_id": "4ed91a6d-273f-4ca4-ab39-ef68e60edded",
+    "booking_id": "f9c25036-9bcb-4907-b301-65dd791da8ba",
+    "status": 201,
+    "latency_ms": 72.41
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "c06716bb-41d5-4c29-82b8-e95fce54bf28",
+    "seat_id": "4934def7-abaf-4459-9768-bf86faea7a78",
+    "booking_id": "a6589090-0ec2-4c84-9063-76930084fd75",
+    "status": 201,
+    "latency_ms": 85.32
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "773ab667-cc41-4e2e-90a2-318a0e510555",
+    "seat_id": "37b70b57-b227-4982-ba06-35809b225e76",
+    "booking_id": "573ef66a-ee4a-4a0f-a01c-a5f05bd3b9f0",
+    "status": 201,
+    "latency_ms": 90.18
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "bb10828d-1243-4ba8-adb9-cb774720ca9b",
+    "seat_id": "39125bd1-2e2e-4a0d-bd2a-ae9d1fb6ce14",
+    "booking_id": "3ad76c05-ff8d-4d58-abbb-80467002418f",
+    "status": 201,
+    "latency_ms": 36.85
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "4f207d70-d48d-4172-9391-57f0c3ccd8ef",
+    "seat_id": "72b5b6b5-0e8e-46fc-9d08-0682fec8b313",
+    "booking_id": "2ff46ef9-1c27-4805-90c6-7010d899aa70",
+    "status": 201,
+    "latency_ms": 87.06
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "7afda951-573f-4850-ab85-ed46178acab6",
+    "seat_id": "497327a9-3fdc-4b6a-8f10-60a3ac1d7b25",
+    "booking_id": "00bd2330-32b3-49b2-afe9-66cdbfd8b901",
+    "status": 201,
+    "latency_ms": 52.4
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "eecfed6c-fddd-4ba0-8e59-09b8520d5bd0",
+    "seat_id": "e2530e79-2776-4d05-8cef-26708dc3ea86",
+    "booking_id": "30152888-4974-49ac-b4ff-a97fa4285a6b",
+    "status": 201,
+    "latency_ms": 84.12
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "ce33afbd-03f4-4f6a-a7ef-6fd0a5646c34",
+    "seat_id": "b9a1fa9d-51d6-4a90-8116-fcee55814a69",
+    "booking_id": "a71d2192-541c-41a1-8426-4d5d36fe50ca",
+    "status": 201,
+    "latency_ms": 60.99
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "32d9a9ac-81f3-4cb7-a710-a62b1fdd7a18",
+    "seat_id": "9a213e7b-f664-4da2-b9d2-9cdc037e6dfc",
+    "booking_id": "ab5e04eb-4ad5-4756-9c14-e192294a4507",
+    "status": 201,
+    "latency_ms": 104.43
+  },
+  {
+    "worker": 0,
+    "phase": "baseline",
+    "idempotency_key": "f4df84cd-e124-40e3-be9e-b89dff40cd14",
+    "seat_id": "c296bb74-4162-4f85-b836-7c7bf0a1f0a4",
+    "booking_id": "99bded57-68a1-4694-bd9b-b5b1cbdadaea",
+    "status": 201,
+    "latency_ms": 27.1
+  },
+  {
+    "worker": 1,
+    "phase": "baseline",
+    "idempotency_key": "5103e8bb-1e8f-4b99-bbc4-e5a9e18d1614",
+    "seat_id": "41b03e8d-8d5a-4fcc-9510-123039d1a876",
+    "booking_id": "b7c6d434-b867-41dd-8e48-1ee9a7343802",
+    "status": 201,
+    "latency_ms": 41.66
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "337780b1-0640-495b-ad80-cc95fcd71567",
+    "seat_id": "7c482368-56f5-4dc5-ab3a-8e13c8044fb7",
+    "booking_id": "a908c45c-fe5c-4c92-bfef-715683f7b188",
+    "status": 201,
+    "latency_ms": 28.84
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "8bd9366b-c3eb-4a31-9277-a9f1786d3894",
+    "seat_id": "d96482ad-33c1-4b1d-86ed-5091876d1f79",
+    "booking_id": "0ff194c5-e2c6-4b69-8277-20a217b1f85d",
+    "status": 201,
+    "latency_ms": 83.04
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "4164bd45-4fbf-47f3-9a10-1debd9c72190",
+    "seat_id": "5baca5be-04b1-45cd-ac30-6ed5eed980fc",
+    "booking_id": "5767f760-4541-4396-abf5-399eb2e628e7",
+    "status": 201,
+    "latency_ms": 72.59
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "d831c55c-70cb-4f92-b410-3a86d03eed3c",
+    "seat_id": "da41b438-99b7-4346-9951-7c31152327f8",
+    "booking_id": "630cc4c8-f6c8-4101-893a-86dc170a01f7",
+    "status": 201,
+    "latency_ms": 66.91
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "68b18fdd-fdee-44cc-bab6-a5166bf24b01",
+    "seat_id": "66665ed7-5729-47ea-904b-ce6df7dc17c4",
+    "booking_id": "eea5fd13-5331-4dcd-abce-ef792fc6b8f1",
+    "status": 201,
+    "latency_ms": 5092.13
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "b35ee27c-0869-47ce-9a65-c087c44caf04",
+    "seat_id": "61ae313d-e993-497c-8875-5bab5ce8cc91",
+    "booking_id": "5adb9c9a-21aa-4450-9728-66fb8406e6fb",
+    "status": 201,
+    "latency_ms": 24.74
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "3d0f81b0-59df-4f4d-bfcf-dba40fdaf363",
+    "seat_id": "7dba5cbc-9acd-46fa-a104-1dd7e3671c27",
+    "booking_id": "2b60a0b3-6117-4387-a5e3-93a6c731c17b",
+    "status": 201,
+    "latency_ms": 5139.19
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "23bf7843-f951-4cd3-88cf-7ba322e9dc7e",
+    "seat_id": "e98cef48-62ff-4423-98e8-c70dc1b184fd",
+    "booking_id": "b792e9a7-5833-4ad5-87a6-8f66bbc9a527",
+    "status": 201,
+    "latency_ms": 22.21
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "86980dd8-aeae-4d47-a8ae-a814a41b4253",
+    "seat_id": "7a9c42bc-4131-47bd-ab47-f39b28a2b753",
+    "booking_id": "877ef04c-54cd-4e0c-8648-00beda167ad9",
+    "status": 201,
+    "latency_ms": 5188.09
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "883b2960-039f-4144-92a1-395fea9402f1",
+    "seat_id": "5d6cbe80-56cd-427d-a987-6fa188d62d60",
+    "booking_id": "3dc18f19-5532-4c01-b5fc-920b8a24fc91",
+    "status": 201,
+    "latency_ms": 25.33
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "04094952-f558-45c2-a09d-c9fc64d86dc1",
+    "seat_id": "d300178a-2e87-461b-abf4-b250e0d35344",
+    "booking_id": "18c6b8e7-1970-4048-a78e-8dedc78ad465",
+    "status": 201,
+    "latency_ms": 71.52
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "cc4aa261-68fb-4d89-ab46-ce20b30f1537",
+    "seat_id": "ec738c92-7107-4560-bf29-932e2f94cc19",
+    "booking_id": "365c75af-0704-45f1-abaa-ea4a09e46d07",
+    "status": 201,
+    "latency_ms": 5195.24
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "5a1bfa6c-5163-48f1-926f-9b825070da7c",
+    "seat_id": "51c46d05-c296-42c1-a85d-38c28c6b4775",
+    "booking_id": "94c565d8-b0ee-45cd-b4bc-d4eab757681e",
+    "status": 201,
+    "latency_ms": 71.22
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "1048a8b1-f7f6-4a24-af75-bf2d6d4f1aaa",
+    "seat_id": "ec5b6345-5980-4351-90af-dcdd8e2d1716",
+    "booking_id": "869b3ec1-a5fd-4757-907f-0ddb243de7e2",
+    "status": 201,
+    "latency_ms": 20.35
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "8581cc6c-b456-499e-ac5e-fc69f4fe3c1f",
+    "seat_id": "07a63668-ecfb-4355-b0f1-5aab836245f0",
+    "booking_id": "8f31d3f7-b4f0-4578-b0af-64a9ee2ee8c8",
+    "status": 201,
+    "latency_ms": 82.58
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "f42d845f-1cde-4dee-b52c-518bc11c8e71",
+    "seat_id": "510d5e6d-97b3-488b-8916-f7fd4dc1be43",
+    "booking_id": "1b044103-6a33-45a7-a788-b3d4579325d0",
+    "status": 201,
+    "latency_ms": 68.36
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "6b3e14da-56f1-45b0-b212-4a7f173d950c",
+    "seat_id": "3830f850-7f6c-4865-b4db-1c0b55e771a4",
+    "booking_id": "7e182246-bee4-44e2-851c-54eb8bfbb398",
+    "status": 201,
+    "latency_ms": 71.03
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "6f1ba8ae-50d0-4b36-9832-cc63a6122f82",
+    "seat_id": "77e4a647-f1ac-4420-8159-2cb2cb22f2fb",
+    "booking_id": "ef907acd-8f71-46af-8b08-4074c36fbe21",
+    "status": 201,
+    "latency_ms": 66.56
+  },
+  {
+    "worker": 1,
+    "phase": "degraded",
+    "idempotency_key": "3078a5b6-d964-4a48-82b3-793c8db115fd",
+    "seat_id": "86c38426-3db5-4477-b882-3ee8b69d650e",
+    "booking_id": "89416a25-d3a1-4ca9-8564-37b2e9c96b56",
+    "status": 201,
+    "latency_ms": 73.54
+  },
+  {
+    "worker": 0,
+    "phase": "degraded",
+    "idempotency_key": "39190b69-22a7-4365-ace0-0f7e2b806673",
+    "seat_id": "92b2c078-364e-4647-9972-99a2fc73d9ad",
+    "booking_id": "bba90c27-82dd-484f-a2c3-0c5fb5431212",
+    "status": 201,
+    "latency_ms": 75.39
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "2b72c7c3-28d5-4d27-9dd9-49cc1eca61c4",
+    "seat_id": "2286f422-e63b-48c2-97e6-cec64e870b2d",
+    "booking_id": "8917bfe4-4d5c-4751-b3e0-269bacd520af",
+    "status": 201,
+    "latency_ms": 75.1
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "1a30d636-44d0-443a-9a39-e904467ecf7e",
+    "seat_id": "de6b0923-a176-4d7f-9bf8-d50d1f6554b8",
+    "booking_id": "5e32ef64-eb0a-4407-bfeb-030256d63598",
+    "status": 201,
+    "latency_ms": 78.32
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "de8ecfba-f4a6-4373-982c-fd0699386844",
+    "seat_id": "4d836e4f-b06a-4164-9d88-785a00cadf14",
+    "booking_id": "4a6ce046-1d2c-4659-b379-19108e388f45",
+    "status": 201,
+    "latency_ms": 72.77
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "699a0c3c-83c2-4172-a960-0ca7fa3f4442",
+    "seat_id": "505c3a1b-1dd8-45f0-a4f6-5157cb2f8d50",
+    "booking_id": "a09cd518-aaec-408d-a914-17e32f918988",
+    "status": 201,
+    "latency_ms": 90.8
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "457f376e-8ad9-42f8-98ed-edfc4620f380",
+    "seat_id": "ea87cfb0-235c-4839-a052-8164ccaf436a",
+    "booking_id": "014c4d48-d2eb-4c3e-ae81-3679a67e66c7",
+    "status": 201,
+    "latency_ms": 79.15
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "44613fd9-eff7-4c9c-ae8d-104a2aab8760",
+    "seat_id": "30170b7c-724f-462f-b33a-0563e6cd75dc",
+    "booking_id": "8b6e29eb-a363-4d25-a438-336d9131457c",
+    "status": 201,
+    "latency_ms": 29.41
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "6aa26f8a-b988-47e5-9fec-9f98ae1a9d34",
+    "seat_id": "d0c034a2-46a6-4ec2-bcf4-bf87ccbe7938",
+    "booking_id": "34514990-5b7c-477d-b079-bda6dff0751c",
+    "status": 201,
+    "latency_ms": 66.55
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "90ea8609-1d82-4fac-b0ac-262da11aba77",
+    "seat_id": "e932a48e-cf2b-4f4c-b91b-4fbd38596352",
+    "booking_id": "31ac57e0-06c3-4b41-aaf1-31490189508f",
+    "status": 201,
+    "latency_ms": 75.19
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "39953234-65f4-483a-a680-bd7ab56b1d10",
+    "seat_id": "2df7d7f8-7402-4323-9987-d4d2734cec96",
+    "booking_id": "f4400e44-83c4-44a7-bb51-c2df223a1761",
+    "status": 201,
+    "latency_ms": 69.84
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "c2aeb212-7084-4179-9836-d6bcede03a9f",
+    "seat_id": "19679f85-3748-4ae2-8c64-aa4c0eec705f",
+    "booking_id": "533e8b58-5f9e-47e9-9cc5-6f894db4d4ea",
+    "status": 201,
+    "latency_ms": 82.01
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "ad7303e8-4f45-40ae-939e-31179f1ecb68",
+    "seat_id": "c2bbb194-6236-41fa-b3ef-30c9e7763c77",
+    "booking_id": "7f36bd6d-3c41-4215-90ef-32a30242d586",
+    "status": 201,
+    "latency_ms": 81.37
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "681b6fb6-6d9d-4209-8fa5-c9f78f08937d",
+    "seat_id": "a4cb483a-f702-4f5a-b180-cfcbfbf0244b",
+    "booking_id": "8ae5edae-935a-49fa-b183-6451cfa4775f",
+    "status": 201,
+    "latency_ms": 71.28
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "eeb60e1f-d9c5-4343-8493-d0e8a7a1562b",
+    "seat_id": "b3e915bb-72a4-4628-bfc3-4f360b5c15ed",
+    "booking_id": "4b0993a1-5f91-4b39-b5da-e8d37ddc27d7",
+    "status": 201,
+    "latency_ms": 93.17
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "bbb7dd9e-2221-458a-a578-1a6cd300ab30",
+    "seat_id": "b3951ad0-68d0-4395-aedf-e83782a52d4d",
+    "booking_id": "b7baace1-66b5-4cae-97fa-81632e166c23",
+    "status": 201,
+    "latency_ms": 178.5
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "90561a9d-ffae-4e39-801c-59e8435356b2",
+    "seat_id": "d02e4158-427a-40ba-8784-6f20f7d4c1bf",
+    "booking_id": "a94ac45c-522f-467d-a037-ad520273a936",
+    "status": 201,
+    "latency_ms": 23.12
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "facd100e-90e2-468f-8878-f86bcfe2f05e",
+    "seat_id": "d823174c-5b6f-40be-b455-2c38a5ed01cf",
+    "booking_id": "d1b44ab6-f65e-43d1-b40f-d47f914a9f35",
+    "status": 201,
+    "latency_ms": 33.85
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "4d5ac24c-07e6-4bd8-8db7-ca06ef151b92",
+    "seat_id": "44ce70cd-277e-4852-bf4f-72cea0393e4e",
+    "booking_id": "8ed2e920-b9fa-4c3e-8dd3-22ce72adce7f",
+    "status": 201,
+    "latency_ms": 77.95
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "9e3e033b-88c1-4642-9a32-3c05f2233767",
+    "seat_id": "3563c256-2ff6-4b87-8635-851ab48da4fb",
+    "booking_id": "9a126180-816e-48b2-8888-e9b6d1d67b6b",
+    "status": 201,
+    "latency_ms": 75.57
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "2bbf0dd6-9eba-4dc3-9438-348429e0655c",
+    "seat_id": "6c8644e3-b965-4b9f-9dd6-107ee9690ecc",
+    "booking_id": "2dec3936-57ab-4334-bd79-9715b058133f",
+    "status": 201,
+    "latency_ms": 106.74
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "4d1005ba-e167-4926-9dd3-88567a1ca80a",
+    "seat_id": "a20954fa-c4e1-4ca7-a37b-e625d27025aa",
+    "booking_id": "7e9aed23-0f14-4536-8ae7-75b7db2c9859",
+    "status": 201,
+    "latency_ms": 94.25
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "360f1d6f-cc9e-4e0e-a302-ac9ee7b16996",
+    "seat_id": "40978a7a-a930-4d1c-98c2-52527dd33431",
+    "booking_id": "0995d4d1-85e5-4a5f-b1c9-7db0ead28fd8",
+    "status": 201,
+    "latency_ms": 27.31
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "1956233b-f1f9-4bb2-ae3b-06622aaaa35a",
+    "seat_id": "ebe2d919-2248-4202-8946-19275f1a4387",
+    "booking_id": "75fb246e-e42d-457f-913d-554cb9da4c75",
+    "status": 201,
+    "latency_ms": 54.82
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "2449c5fa-51c0-4d90-ad5d-63565337ffb6",
+    "seat_id": "6904006f-947b-423b-b912-e685c20814f0",
+    "booking_id": "0ddafcd2-b548-42b2-9c59-b178fee631e0",
+    "status": 201,
+    "latency_ms": 74.78
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "578add13-5852-45de-ac7d-0640d3d45b94",
+    "seat_id": "7b8a5d64-8e48-4e02-9e2b-d5d8800465f1",
+    "booking_id": "51996cc2-ee62-47ba-beea-eefa9d95dd8c",
+    "status": 201,
+    "latency_ms": 29.04
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "0b609551-ce54-4aa4-a0d9-0ba338f7ab1b",
+    "seat_id": "2a0d2faf-170b-4dc0-a606-cc2df9c10099",
+    "booking_id": "159c0983-5baa-4140-b8b0-a6608b607876",
+    "status": 201,
+    "latency_ms": 79.32
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "9059b8d8-885a-4f03-aeae-a93afe35fc56",
+    "seat_id": "467f774d-2f05-4166-b156-13ca82155401",
+    "booking_id": "4ddceddc-6690-45bb-82a6-5889e5fb8386",
+    "status": 201,
+    "latency_ms": 84.83
+  },
+  {
+    "worker": 0,
+    "phase": "recovery",
+    "idempotency_key": "3267e839-0948-453c-8c53-ab929b16a3d1",
+    "seat_id": "90197eaf-4c09-4923-ab56-a3f00b0f529f",
+    "booking_id": "6e0acb6b-daa0-42a9-9c26-5c6907018829",
+    "status": 201,
+    "latency_ms": 64.38
+  },
+  {
+    "worker": 1,
+    "phase": "recovery",
+    "idempotency_key": "86156e32-f058-4ba4-9e69-84787b339d53",
+    "seat_id": "3ef25443-91d3-469f-8470-a35700be72bc",
+    "booking_id": "a8dcd7d2-3960-4979-a9fb-8dbf2b6ee927",
+    "status": 201,
+    "latency_ms": 90.42
+  }
+]

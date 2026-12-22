@@ -1,0 +1,16 @@
+{
+  "total_requests": 68,
+  "successful_requests": 68,
+  "unexpected_errors": 0,
+  "failure_rate_percent": 0.0,
+  "successful_during_node_failure": 20,
+  "successful_during_recovery": 28,
+  "database_records": 68,
+  "database_integrity_passed": true,
+  "phases": {
+    "baseline:HTTP_201": 20,
+    "degraded:HTTP_201": 20,
+    "recovery:HTTP_201": 28
+  },
+  "availability_and_integrity_passed": true
+}
