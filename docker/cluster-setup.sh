@@ -1,20 +1,32 @@
 #!/usr/bin/env bash
-set -e
+set -euo pipefail
 
-echo "Starting CockroachDB 3-node cluster..."
-docker compose up -d
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+COMPOSE_FILE="$SCRIPT_DIR/docker-compose.yaml"
+SCHEMA_FILE="$REPO_ROOT/database/schema.sql"
 
-echo "Waiting for nodes to come up..."
-sleep 5
+docker compose -f "$COMPOSE_FILE" up -d node1 node2 node3 haproxy
 
-echo "Initializing cluster..."
-docker exec -it node1 ./cockroach init --insecure --host=node1 || true
+initialized=false
+for _ in $(seq 1 30); do
+    if docker exec node1 ./cockroach init --insecure --host=node1 >/dev/null 2>&1; then
+        initialized=true
+        break
+    fi
+    if docker exec node1 ./cockroach node status --insecure --host=node1 >/dev/null 2>&1; then
+        initialized=true
+        break
+    fi
+    sleep 2
+done
 
-echo "Applying schema..."
-sed 's/ON DELETE SET NULL/ON DELETE NO ACTION/g' /mnt/c/Users/NadaF/Downloads/schema.sql | docker exec -i node1 ./cockroach sql --insecure --host=node1
+if [[ "$initialized" != true ]]; then
+    echo "CockroachDB did not initialize" >&2
+    exit 1
+fi
 
-echo "Seeding database..."
-docker exec -i node1 ./cockroach sql --insecure --host=node1 < /mnt/c/Users/NadaF/Downloads/seed.sql
+docker exec -i node1 ./cockroach sql --insecure --host=node1 < "$SCHEMA_FILE"
+docker compose -f "$COMPOSE_FILE" up -d --build api
 
-echo "Checking cluster status..."
-docker exec -it node1 ./cockroach node status --insecure --host=node1
+echo "Ready: API http://localhost:8000, CockroachDB via HAProxy localhost:26257"

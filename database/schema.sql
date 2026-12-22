@@ -2,7 +2,7 @@ CREATE DATABASE IF NOT EXISTS cinema_booking;
 USE cinema_booking;
 
 -- 1. Customers
-CREATE TABLE customers (
+CREATE TABLE IF NOT EXISTS customers (
     customer_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     full_name STRING NOT NULL,
     email STRING UNIQUE NOT NULL,
@@ -10,7 +10,7 @@ CREATE TABLE customers (
 );
 
 -- 2. Movies
-CREATE TABLE movies (
+CREATE TABLE IF NOT EXISTS movies (
     movie_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     title STRING NOT NULL,
     duration_minutes INT NOT NULL CHECK (duration_minutes > 0),
@@ -18,14 +18,14 @@ CREATE TABLE movies (
 );
 
 -- 3. Halls
-CREATE TABLE halls (
+CREATE TABLE IF NOT EXISTS halls (
     hall_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     hall_name STRING UNIQUE NOT NULL,
     capacity INT NOT NULL CHECK (capacity > 0)
 );
 
 -- 4. Seats
-CREATE TABLE seats (
+CREATE TABLE IF NOT EXISTS seats (
     seat_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     hall_id UUID NOT NULL REFERENCES halls(hall_id) ON DELETE CASCADE,
     row_label STRING NOT NULL,
@@ -34,7 +34,7 @@ CREATE TABLE seats (
 );
 
 -- 5. Showtimes
-CREATE TABLE showtimes (
+CREATE TABLE IF NOT EXISTS showtimes (
     showtime_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     movie_id UUID NOT NULL REFERENCES movies(movie_id) ON DELETE CASCADE,
     hall_id UUID NOT NULL REFERENCES halls(hall_id) ON DELETE CASCADE,
@@ -44,11 +44,13 @@ CREATE TABLE showtimes (
 );
 
 -- 6. Bookings
-CREATE TABLE bookings (
+CREATE TABLE IF NOT EXISTS bookings (
     booking_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     customer_id UUID NOT NULL REFERENCES customers(customer_id),
     showtime_id UUID NOT NULL REFERENCES showtimes(showtime_id),
     idempotency_key UUID UNIQUE NOT NULL,
+    request_seat_ids UUID[] NOT NULL,
+    idempotency_response JSONB,
     status STRING NOT NULL DEFAULT 'pending'
         CHECK (status IN ('pending', 'confirmed', 'cancelled', 'failed')),
     total_amount DECIMAL(10, 2) NOT NULL CHECK (total_amount >= 0),
@@ -57,8 +59,12 @@ CREATE TABLE bookings (
     INDEX idx_bookings_customer (customer_id)
 );
 
+-- Keep existing local databases compatible when this task is applied later.
+ALTER TABLE bookings ADD COLUMN IF NOT EXISTS request_seat_ids UUID[];
+ALTER TABLE bookings ADD COLUMN IF NOT EXISTS idempotency_response JSONB;
+
 -- 7. Showtime_Seats
-CREATE TABLE showtime_seats (
+CREATE TABLE IF NOT EXISTS showtime_seats (
     showtime_id UUID NOT NULL REFERENCES showtimes(showtime_id) ON DELETE CASCADE,
     seat_id UUID NOT NULL REFERENCES seats(seat_id) ON DELETE CASCADE,
     seat_status STRING NOT NULL DEFAULT 'available'
@@ -69,12 +75,12 @@ CREATE TABLE showtime_seats (
     CONSTRAINT fk_showtime_seats_booking_showtime
         FOREIGN KEY (booking_id, showtime_id)
         REFERENCES bookings (booking_id, showtime_id)
-        ON DELETE SET NULL,
+        ON DELETE NO ACTION,
     INDEX idx_showtime_seats_booking (booking_id)
 );
 
 -- 8. Tickets
-CREATE TABLE tickets (
+CREATE TABLE IF NOT EXISTS tickets (
     ticket_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     booking_id UUID NOT NULL,
     showtime_id UUID NOT NULL,
